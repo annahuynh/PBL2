@@ -1,0 +1,22 @@
+Noi Bai (HAN) - Ha Noi
+Cat Bi (HPH) - Hai Phong
+Van Don (VDO) - Quang Ninh
+Dien Bien Phu (DIN) - Dien Bien
+Tho Xuan (THD) - Thanh Hoa
+Dong Hoi (VDH) - Quang Binh
+Vinh (VII) - Nghe An
+Phu Bai (HUI) - Thua Thien Hue
+Da Nang (DAD) - Da Nang
+Chu Lai (VCL) - Quang Nam
+Lien Khuong (DLI) - Lam Dong
+Phu Cat (UIH) - Binh Dinh
+Tuy Hoa (TBB) - Phu Yen
+Cam Ranh (CXR) - Khanh Hoa
+Pleiku (PXU) - Gia Lai
+Buon Ma Thuot (BMV) - Dak Lak
+Tan Son Nhat (SGN) - Ho Chi Minh City
+Can Tho (VCA) - Can Tho
+Rach Gia (VKG) - Kien Giang
+Ca Mau (CAH) - Ca Mau
+Con Dao (VCS) - Ba Ria - Vung Tau
+Phu Quoc (PQC) - Kien Giang

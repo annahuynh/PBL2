@@ -1,0 +1,41 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>sky.jpg</file>
+        <file>plane.png</file>
+        <file>choose.png</file>
+        <file>chosen.png</file>
+        <file>return.png</file>
+        <file>return1.png</file>
+        <file>Frame 1.png</file>
+        <file>Frame 2.png</file>
+        <file>Frame 3.png</file>
+        <file>Frame 4.png</file>
+        <file>Frame 5.png</file>
+        <file>Frame 6.png</file>
+        <file>Frame 2(main).png</file>
+        <file>seatMap.png</file>
+        <file>Frame 24.png</file>
+        <file>Frame 25.png</file>
+        <file>Framfly.png</file>
+        <file>Frame 27.png</file>
+        <file>Frame 18.png</file>
+        <file>Frame 20.png</file>
+        <file>Frame 28.png</file>
+        <file>Frame 7(A).png</file>
+        <file>Frame 8.png</file>
+        <file>Frame 13.png</file>
+        <file>Frame 16.png</file>
+        <file>Frame 14 .png</file>
+        <file>Frame 31.png</file>
+        <file>Frame 32.png</file>
+        <file>Frame 33.png</file>
+        <file>Frame 29.png</file>
+        <file>Frame 30.png</file>
+        <file>Frame 34.png</file>
+        <file>Frame 26.png</file>
+        <file>Frame 35.png</file>
+        <file>return3.png</file>
+        <file>Frame 0.png</file>
+        <file>Frame 17.png</file>
+    </qresource>
+</RCC>
